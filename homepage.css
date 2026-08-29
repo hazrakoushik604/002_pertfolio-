@@ -1,0 +1,359 @@
+```css
+/* =========================
+   General
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   Header
+========================= */
+
+header {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+
+/* =========================
+   Sections
+========================= */
+
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 30px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #111827;
+}
+
+
+/* =========================
+   Home
+========================= */
+
+#home {
+    max-width: none;
+    text-align: center;
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    color: white;
+    padding: 100px 20px;
+}
+
+#home h2 {
+    color: white;
+    font-size: 42px;
+}
+
+#home p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 19px;
+}
+
+#home button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: white;
+    color: #2563eb;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#home button:hover {
+    background-color: #111827;
+    color: white;
+}
+
+
+/* =========================
+   About
+========================= */
+
+#about {
+    text-align: center;
+}
+
+#about p {
+    max-width: 750px;
+    margin: 10px auto;
+    font-size: 17px;
+}
+
+
+/* =========================
+   Skills
+========================= */
+
+#skills ul {
+    max-width: 700px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    list-style: none;
+}
+
+#skills li {
+    background-color: white;
+    padding: 18px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#skills li:hover {
+    transform: translateY(-5px);
+    background-color: #2563eb;
+    color: white;
+}
+
+
+/* =========================
+   Education
+========================= */
+
+#education {
+    text-align: center;
+}
+
+#education table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#education th {
+    background-color: #111827;
+    color: white;
+    padding: 15px;
+}
+
+#education td {
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+
+/* =========================
+   Projects
+========================= */
+
+#projects {
+    display: block;
+}
+
+#projects article {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#projects article:hover {
+    transform: translateY(-5px);
+}
+
+#projects h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+#projects a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#projects a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   Experience
+========================= */
+
+#experience {
+    text-align: center;
+}
+
+#experience h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+#experience p {
+    max-width: 700px;
+    margin: auto;
+}
+
+
+/* =========================
+   Contact
+========================= */
+
+#contact {
+    text-align: center;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form input[type="submit"]:hover {
+    background-color: #111827;
+}
+
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    #home h2 {
+        font-size: 32px;
+    }
+
+    #skills ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    #skills ul {
+        grid-template-columns: 1fr;
+    }
+
+    #home h2 {
+        font-size: 28px;
+    }
+}
+```
